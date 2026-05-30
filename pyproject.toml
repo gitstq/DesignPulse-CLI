@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "designpulse-cli"
+version = "1.0.0"
+description = "🎨 DesignPulse-CLI - AI Code Aesthetics Enhancement Engine"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+keywords = ["design", "aesthetics", "frontend", "css", "html", "code-quality", "ai", "cli"]
+
+[project.scripts]
+designpulse = "designpulse.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["designpulse*"]
